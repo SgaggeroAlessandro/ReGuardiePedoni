@@ -1,0 +1,36 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="ReGuardiePedoni.MainWindow"
+        Title="ReGuardiePedoni">
+<DockPanel>
+
+        <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button Content="Apri file" Click="Apri_Click"/>
+            <Button Content="Passo" Click="Passo_Click"/>
+            <Button Content="Esegui tutto" Click="EseguiTutto_Click"/>
+        </StackPanel>
+
+        <Grid ColumnDefinitions="2*,*">
+
+            <StackPanel Grid.Column="0">
+                <TextBlock Text="Pedoni"/>
+                <WrapPanel Name="PannelloPedoni"/>
+                <TextBlock Text="Guardie"/>
+                <WrapPanel Name="PannelloGuardie"/>
+                <TextBlock Text="Re"/>
+                <StackPanel Name="PannelloRe" Orientation="Horizontal"/>
+            </StackPanel>
+
+            <Grid Grid.Column="1" RowDefinitions="Auto,*,Auto,*">
+                <TextBlock Grid.Row="0" Text="Comandi"/>
+                <ListBox Grid.Row="1" Name="ComandiListBox"/>
+                <TextBlock Grid.Row="2" Text="Registro"/>
+                <ListBox Grid.Row="3" Name="RegistroListBox"/>
+            </Grid>
+
+        </Grid>
+    </DockPanel>
+</Window>
